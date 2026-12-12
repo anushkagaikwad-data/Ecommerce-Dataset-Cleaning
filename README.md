@@ -1,168 +1,72 @@
-E-Commerce Sales \& Customer Analysis
+# Task 1 – ECommerce-Dataset-Cleaning
 
+## Project Overview
 
+This project focuses on cleaning and preparing an e-commerce retail transactions dataset using Python. The main purpose was to identify data quality issues, handle missing values, standardise inconsistent data, and prepare the dataset for further analysis.
 
-* Project Overview
+## Objective
 
-This project focuses on analysing e-commerce sales data to understand sales performance, product categories, customer behaviour and business trends.
+The objective of this task was to:
 
+- Understand the structure of the raw dataset.
+- Identify missing values and duplicate records.
+- Handle inconsistent data.
+- Correct data types.
+- Prepare a clean dataset for analysis.
 
+## Dataset Information
 
-The project includes data cleaning, exploratory data analysis and an interactive Power BI dashboard.
+- **Dataset Name:** Ecommerce Retail Transactions
+- **Original Records:** 12,180 rows
+- **Original Columns:** 13
+- **Cleaned Records:** 11,814 rows
+- **Cleaned Columns:** 14
 
+## Tools and Technologies
 
+- Python
+- Jupyter Notebook
+- Pandas
 
-* Project Objectives
+## Data Cleaning Steps
 
-\- Clean and prepare the e-commerce dataset.
+1. **Data Loading:** Imported Pandas and loaded the raw CSV dataset into Jupyter Notebook.
+2. **Data Exploration:** Checked the number of rows and columns, column names, data types, and statistical information.
+3. **Missing Value Checking:** Identified missing values in the dataset.
+4. **Duplicate Checking:** Checked duplicate records.
+5. **Data Type Correction:** Corrected data types, especially date and numerical columns.
+6. **Data Standardisation:** Standardised inconsistent country names, such as `India`, `india`, and `IN`.
+7. **Column Removal:** Removed the `Customer_Rating` column because around 50% of its values were missing and it was not required for the main analysis.
+8. **Feature Creation:** Extracted the month name from the order date to make future analysis easier.
+9. **Final Dataset:** Saved the cleaned data separately as `ecommerce_cleaned.csv`.
 
-\- Analyse overall sales performance.
+## Final Dataset
 
-\- Calculate important business KPIs.
+After the cleaning process, the dataset contained:
 
-\- Identify top-performing product categories and products.
+- 11,814 records
+- 14 columns
+- No missing values in the cleaned dataset
 
-\- Analyse monthly revenue trends.
+## Project Files
 
-\- Present business insights using Power BI.
+- `Ecommerce_Project.ipynb` – Jupyter Notebook containing the data cleaning process.
+- `ecommerce_retail_transactions_raw.csv` – Original raw dataset.
+- `ecommerce_cleaned.csv` – Final cleaned dataset.
 
-
-
-* Dataset Information
-
-\- Original records: 12,180
-
-\- Cleaned records: 11,814
-
-\- Columns in cleaned dataset: 14
-
-\- Date range: January 2024 – December 2026
-
-
-
-The dataset was obtained from GitHub.
-
-
-
-* Tools \& Technologies
-
-\- Python
-
-\- Pandas
-
-\- Jupyter Notebook
-
-\- Microsoft Power BI
-
-\- Microsoft Excel
-
-
-
-* Data Cleaning
-
-The following steps were performed:
-
-\- Checked missing values.
-
-\- Analysed duplicate records.
-
-\- Corrected data types.
-
-\- Validated important columns.
-
-\- Standardised country names.
-
-\- Removed the Customer\_Rating column because it contained a large number of missing values and was not required for the main analysis.
-
-
-
-Key Project Results
-
-
-
-* KPI
-
-
-
-* &#x20;Total Revenue - $1,393,607.80 
-* &#x20;Total Orders - 11,814 | Average Order Value - $117.96 
-* &#x20;Total Units Sold - 24,321 
-* &#x20;Top Category by Quantity - Home \& Kitchen 
-* &#x20;Top Revenue Product - Power Bank 
-
-
-
-Power BI Dashboard
-
-The dashboard includes:
-
-\- Monthly Revenue Trend
-
-\- Revenue by Product Category
-
-\- Sales Contribution by Payment Method
-
-\- Total Revenue
-
-\- Total Orders
-
-\- Average Order Value
-
-\- Total Units Sold
-
-
-
-* Project Structure
-
-
-
-Ecommerce-Sales-Customer-Analysis/
-
+## Project Structure
+Ecommerce-Data-Cleaning/
 │
-
-├── data/
-
-│   ├── raw/
-
-│   └── cleaned/
-
-│
-
-├── notebooks/
-
-│   └── Ecommerce\_Project.ipynb
-
-│
-
-├── outputs/
-
-│   └── E-commerce\_Sales\_Customer\_Analysis.pbix
-
-│
-
-├── reports/
-
-│   ├── Ecommerce\_Project\_Documentation.pdf
-
-│   └── Ecommerce\_Project\_Documentation.docx
-
-│
-
-├── screenshots/
-
-│
-
+├── Ecommerce_Project.ipynb
+├── ecommerce_retail_transactions_raw.csv
+├── ecommerce_cleaned.csv
 └── README.md
+```
 
+## Conclusion
 
+Through this task, I learned how to clean and prepare real-world e-commerce data using Python and Pandas. I understood how to inspect missing values, check duplicates, standardise inconsistent values, correct data types, and create a clean dataset ready for further analysis.
 
-Conclusion
+## Author
 
-This project helped me gain practical experience in data cleaning, data analysis, KPI calculation and dashboard development. It also helped me understand how data can be converted into useful business insights.
-
-
-
-Author
-
-Anushka Gaikwad
-
+**Anushka Gaikwad**
