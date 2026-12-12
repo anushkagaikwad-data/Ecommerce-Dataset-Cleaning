@@ -1,4 +1,4 @@
-# Task 1 – ECommerce-Dataset-Cleaning
+# Task 1 – ECommerce Dataset Cleaning
 
 ## Project Overview
 
@@ -55,6 +55,8 @@ After the cleaning process, the dataset contained:
 - `ecommerce_cleaned.csv` – Final cleaned dataset.
 
 ## Project Structure
+
+```text
 Ecommerce-Data-Cleaning/
 │
 ├── Ecommerce_Project.ipynb
